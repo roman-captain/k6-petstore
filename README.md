@@ -36,7 +36,7 @@ k6 run tests/petstore.test.js
 
 ## CI/CD
 
-Tests run automatically on every push to main branch via GitHub Actions.
+Tests run manually via GitHub Actions - go to Actions tab and click "Run workflow".
 
 Secrets `BASE_URL` and `API_KEY` are passed via GitHub Secrets.
 
